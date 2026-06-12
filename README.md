@@ -1,86 +1,20 @@
-# \# Part 1 — Data Audit, EDA \& Business Understanding
+# Part 1 — Data Audit, EDA & Business Understanding
+**Student:** Subodh Raut
 
-# 
+## How to Run
+```bash
+pip install -r requirements.txt
+jupyter notebook eda_audit.ipynb
+```
+Kernel → Restart & Run All
 
-# \*\*Subodh Raut\*\*
+## Outputs
+- `eda_audit.ipynb` — 7 charts, full audit + EDA
+- `data_quality_report.md`
+- `business_memo.md`
 
-# 
-
-# \## Environment Tested
-
-# 
-
-# \* Python 3.13
-
-# \* Anaconda
-
-# \* Windows 11
-
-# 
-
-# \## Setup
-
-# 
-
-# Install the required packages:
-
-# 
-
-# ```bash
-
-# pip install pandas numpy matplotlib seaborn jupyter
-
-# ```
-
-# 
-
-# Alternatively, use an Anaconda environment with the required packages pre-installed.
-
-# 
-
-# \## Run
-
-# 
-
-# ```bash
-
-# jupyter notebook eda\_audit.ipynb
-
-# ```
-
-# 
-
-# Then select:
-
-# 
-
-# \*\*Kernel → Restart \& Run All\*\*
-
-# 
-
-# \## Outputs
-
-# 
-
-# \* `eda\_audit.ipynb` — 7 charts, full audit and EDA
-
-# \* `data\_quality\_report.md`
-
-# \* `business\_memo.md`
-
-# 
-
-# \## Key Findings
-
-# 
-
-# \* 47% churn rate (balanced dataset)
-
-# \* Recency > 90 days → 83% churn
-
-# \* 12 duplicate orders found
-
-# \* 1,872 post-snapshot orders must not be used as features
-
-
-
+## Key Findings
+- 47% churn rate (balanced dataset)
+- Recency >90d → 83% churn
+- 12 `_DUP` orders found
+- 1,872 post-snapshot orders must NOT be used as features
